@@ -98,19 +98,19 @@ The **agentic architecture** enables autonomous navigation, analysis, and summar
     <tbody>
         <tr>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/923c16da-b56d-4dd8-9bdd-9db9bebda91e" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/48178771-5d95-4325-a864-03b54d218e49" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
         </tr>
         <tr>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/70e7cc06-af43-467e-95e0-68e573884064" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
